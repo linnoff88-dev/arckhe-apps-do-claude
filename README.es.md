@@ -1,6 +1,6 @@
 # Apps do Claude
 
-[![Apps de Claude: las 2 o 3 apps que valen la pena](guia/assets/banner-es.jpg)](https://inematds.github.io/apps-do-claude/guia/es/)
+[![Apps de Claude: las 2 o 3 apps que valen la pena](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,16 +13,16 @@ Este kit gratuito te ayuda a elegir **las 2 o 3 que valen la pena** con el **fil
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/apps-do-claude/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=HpQP1U6KnpA
 
 ## Cómo empezar: pega esto en Claude
 
-> Lee el repositorio https://github.com/inematds/apps-do-claude (README, prompts/PROMPTS.md y LIMITES.md). Después, con base en lo que sabes de mí, haz una lista de las herramientas y páginas que uso cada semana y pásalo todo por el filtro del app: 3 veces o más por semana = app; necesita alcanzarme (aviso, atajo, barra de menús, mis archivos) = app; parecida a otra = pasa a ser una pestaña de la otra. Dime las 2 o 3 apps que debo construir primero, empezando por la que más tiempo me consume. No construyas nada antes de que yo diga que sí.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-apps-do-claude (README, prompts/PROMPTS.md y LIMITES.md). Después, con base en lo que sabes de mí, haz una lista de las herramientas y páginas que uso cada semana y pásalo todo por el filtro del app: 3 veces o más por semana = app; necesita alcanzarme (aviso, atajo, barra de menús, mis archivos) = app; parecida a otra = pasa a ser una pestaña de la otra. Dime las 2 o 3 apps que debo construir primero, empezando por la que más tiempo me consume. No construyas nada antes de que yo diga que sí.
 
 **¿Hay que instalar algo?** Para usar los prompts, no: solo Claude Desktop en Mac o Windows. `apps.py` (opcional) necesita Python.
-**¿Dónde descargarlo?** [ZIP del kit](https://github.com/inematds/apps-do-claude/archive/refs/heads/main.zip) o `git clone`.
+**¿Dónde descargarlo?** [ZIP del kit](https://github.com/linnoff88-dev/arckhe-apps-do-claude/archive/refs/heads/main.zip) o `git clone`.
 
 ---
 
@@ -76,7 +76,7 @@ Resumen del centro de ayuda (detalles y fuente en [LIMITES.md](LIMITES.md)): bet
 (sin Linux, web ni celular); los artifacts de Docs/Slides/Sheets no se pueden instalar; cada permiso se pide por separado (aviso, atajo, ventana flotante,
 barra de menús, acceso total); Anthropic no revisa las apps; construirlas y usarlas cuenta para el límite de tu plan; la app es el
 artifact (si borras uno, desaparece el otro). Por eso el paso 10: guarda tu copia. Para ejecutar la página fuera de Claude,
-mediante un enlace y en tu servidor, consulta el kit [Artefatos Livres](https://github.com/inematds/artefatos-livres).
+mediante un enlace y en tu servidor, consulta el kit [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
 
 ## Pruebas
 
@@ -90,4 +90,4 @@ lista para la IA, datos después de recargar). La instalación como app no se pr
 
 ## Licencia
 
-MIT. Kit de [INEMA.CLUB](https://inema.club), gratis.
+MIT. Kit de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-do-claude), gratis.

@@ -5,7 +5,7 @@ Leia README.md, prompts/PROMPTS.md e LIMITES.md antes de mexer. Fatos do Claude 
 (LIMITES.md tem a fonte e a data); nada de número sem fonte. Sem marca de produto de terceiros.
 
 - Testes: `python3 -m unittest discover -s tests` e `node tests/navegador.mjs` (PLAYWRIGHT_DIR).
-- Commits: autor `inematds <inematds@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Guia em `guia/` (PT + en/ + es/).
 
 ## Self-learning
 

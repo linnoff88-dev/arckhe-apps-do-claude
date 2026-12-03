@@ -83,4 +83,4 @@ com tudo dentro (sem depender de link). Me diga o que deixa de funcionar fora do
 
 Guarde com `python3 apps.py copia app.html --nome <app>` (cada cópia fica datada em `copias/<app>/`).
 Para rodar a página fora do Claude, por link, num servidor seu: kit **Artefatos Livres**
-(https://github.com/inematds/artefatos-livres).
+(https://github.com/linnoff88-dev/artefatos-livres).

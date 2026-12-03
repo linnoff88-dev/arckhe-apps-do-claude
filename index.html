@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-apps-do-claude — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-apps-do-claude</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Apps do Claude</h1>
+<p><a href="capa/capa.png">![Apps do Claude: os 2 ou 3 apps que valem a pena</a>](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<h2>O que é</h2>
+<p>O Claude agora transforma as páginas que ele faz para você (artifacts) em aplicativo no seu computador: ícone próprio,</p>
+<p>janela própria, aviso na tela, atalho de teclado, barra de menus. O risco é sair criando trinta apps e não usar nenhum.</p>
+<p>Este kit gratuito te ajuda a escolher <strong>os 2 ou 3 que valem a pena</strong> pelo <strong>filtro do app</strong> (três perguntas), construir o primeiro</p>
+<p>(o que mais come o seu tempo), juntar o resto como abas, fazer a poda e guardar uma cópia sua do código.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/</strong></p>
+<p>🎬 Vídeo: https://www.youtube.com/watch?v=HpQP1U6KnpA</p>
+<h2>Como começar: cole isto no Claude</h2>
+<p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-apps-do-claude (README, prompts/PROMPTS.md e LIMITES.md). Depois, com base no que você sabe de mim, liste as ferramentas e páginas que eu uso toda semana e passe tudo pelo filtro do app: 3 vezes ou mais por semana = app; precisa me alcançar (aviso, atalho, barra de menus, meus arquivos) = app; parecida com outra = vira aba da outra. Me diga os 2 ou 3 apps que eu devo construir primeiro, começando pelo que mais come o meu tempo. Não construa nada antes do meu sim.</p>
+<p><strong>Precisa instalar algo?</strong> Para usar os prompts, não: só o Claude Desktop no Mac ou no Windows. O <code>apps.py</code> (opcional) precisa de Python.</p>
+<p><strong>Onde baixar?</strong> <a href="https://github.com/linnoff88-dev/arckhe-apps-do-claude/archive/refs/heads/main.zip">ZIP do kit</a> ou <code>git clone</code>.</p>
+<p>---</p>
+<h1>Instalação técnica</h1>
+<h2>O filtro do app (três perguntas)</h2>
+<table>
+<tr><th>#</th><th>Pergunta</th><th>Se sim</th></tr>
+<tr><th>1</th><th>Você usa 3 vezes ou mais por semana?</th><th>**app** (você perde tempo procurando a página)</th></tr>
+<tr><th>2</th><th>Precisa te alcançar: aviso, atalho, barra de menus, seus arquivos?</th><th>**app** (página não faz isso)</th></tr>
+<tr><th>3</th><th>É parecido com um app que você já tem?</th><th>**vira aba** desse app, não app novo</th></tr>
+<tr><th>—</th><th>Nenhuma das três</th><th>fica **página** (artifact)</th></tr>
+</table>
+<h2>O processo, do início ao fim</h2>
+<table>
+<tr><th>#</th><th>Passo</th><th>Comando / onde</th><th>Quem</th></tr>
+<tr><th>1</th><th>Descobrir quais apps valem</th><th>prompt 1 de `prompts/PROMPTS.md` no Claude</th><th>🧠 você + Claude</th></tr>
+<tr><th>2</th><th>Conferir a decisão pelo filtro do app (opcional)</th><th>`python3 apps.py add &quot;&lt;nome&gt;&quot; --usos N [--alcanca] [--parecido X]` e `python3 apps.py decidir`</th><th>⚙️ script</th></tr>
+<tr><th>3</th><th>Construir o primeiro app (o que mais come seu tempo)</th><th>prompt 2, ou colar `exemplos/onde-foi-meu-tempo.html`</th><th>🧠 você + Claude</th></tr>
+<tr><th>4</th><th>Instalar</th><th>no Claude Desktop: menu do título do artifact → Install as app → Install</th><th>🧠 você</th></tr>
+<tr><th>5</th><th>Trazer o que você já tem</th><th>prompt 3 (URL, código ou print do projeto)</th><th>🧠 + Claude</th></tr>
+<tr><th>6</th><th>Ícone e nome</th><th>prompt 4</th><th>🧠 + Claude</th></tr>
+<tr><th>7</th><th>Juntar o que ainda faz fora, como aba</th><th>prompt 5</th><th>🧠 + Claude</th></tr>
+<tr><th>8</th><th>Registrar uso</th><th>`python3 apps.py usei &quot;&lt;nome&gt;&quot;`</th><th>⚙️ script</th></tr>
+<tr><th>9</th><th>Poda (todo mês)</th><th>`python3 apps.py poda --dias 30` + prompt 6</th><th>⚙️ + 🧠</th></tr>
+<tr><th>10</th><th>Guardar uma cópia sua do código</th><th>prompt 7 + `python3 apps.py copia app.html --nome &lt;app&gt;`</th><th>🧠 + ⚙️</th></tr>
+</table>
+<h2>apps.py</h2>
+<p>Python puro, sem dependências. Dados em <code>apps.json</code> (ou <code>APPS_ARQUIVO=<arquivo></code>).</p>
+<pre>
+python3 apps.py add &quot;Onde foi meu tempo&quot; --usos 10 --alcanca --app --desc &quot;registro do dia&quot;
+python3 apps.py add &quot;Estúdio de vídeo&quot; --usos 6 --app --desc &quot;editar vídeo curto e longo&quot;
+python3 apps.py add &quot;Gerador de capa de vídeo&quot; --usos 4 --desc &quot;capa do vídeo curto&quot;
+python3 apps.py add &quot;Relatório do trimestre&quot;
+python3 apps.py decidir
+# Onde foi meu tempo        APP       regra 1: 10 usos na semana (3 ou mais)
+# Estúdio de vídeo          APP       regra 1: 6 usos na semana (3 ou mais)
+# Gerador de capa de vídeo  FUNCAO    regra 3: parecido com &quot;Estúdio de vídeo&quot; (curto, vídeo) -&gt; vira aba dele
+# Relatório do trimestre    ARTIFACT  nenhuma regra: 0 usos/semana, não precisa te alcançar -&gt; fica página
+python3 apps.py poda --dias 30     # o que apagar (parado) e o que juntar (parecidos)
+python3 apps.py relatorio &gt; meus-apps.md
+</pre>
+<h2>O que o app do Claude faz e não faz</h2>
+<p>Resumo da central de ajuda (detalhes e fonte em <a href="LIMITES.md">LIMITES.md</a>): beta; Claude Desktop no Mac e no Windows</p>
+<p>(sem Linux, web e celular); artifacts de Docs/Slides/Sheets não instalam; cada permissão é pedida (aviso, atalho, flutuar,</p>
+<p>barra de menus, acesso total); a Anthropic não revisa os apps; construir e usar conta no limite do seu plano; o app é o</p>
+<p>artifact (apagou um, some o outro). Por isso o passo 10: guarde a sua cópia. Para rodar a página fora do Claude,</p>
+<p>por link e no seu servidor, veja o kit <a href="https://github.com/linnoff88-dev/artefatos-livres">Artefatos Livres</a>.</p>
+<h2>Testes</h2>
+<pre>
+python3 -m unittest discover -s tests                         # 11 testes do apps.py e da página-exemplo
+PLAYWRIGHT_DIR=&lt;node_modules/playwright&gt; node tests/navegador.mjs   # página-exemplo no Chromium
+</pre>
+<p>O que foi testado em 27/11/2026: <code>apps.py</code> (11 testes) e a página-exemplo no Chromium (aviso de pausa, soma por tipo,</p>
+<p>lista para a IA, dados depois de recarregar). A instalação como app não foi testada aqui: a máquina do kit é Linux.</p>
+<h2>Licença</h2>
+<p>MIT. Kit do <a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude">ARCKHÉ AI</a>, grátis.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-apps-do-claude">arckhe-apps-do-claude</a></div>
+</body>
+</html>

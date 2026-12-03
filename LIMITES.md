@@ -19,7 +19,7 @@ lida em 27/11/2026. Recurso em **beta**: confira a página antes de decidir.
 | Atualizar | o app é o artifact: mudou o artifact, mudou o app |
 
 **Inquilino, não dono.** O app mora na sua conta do Claude. Guarde uma cópia do código (prompt 7 e `apps.py copia`).
-Para a página rodar fora do Claude, por link, no seu servidor: https://github.com/inematds/artefatos-livres.
+Para a página rodar fora do Claude, por link, no seu servidor: https://github.com/linnoff88-dev/artefatos-livres.
 
 **O que este kit testou (27/11/2026):** o `apps.py` (testes automáticos) e a página-exemplo no navegador.
 A instalação como app em si não foi testada aqui: a máquina do kit é Linux, onde o recurso não existe.

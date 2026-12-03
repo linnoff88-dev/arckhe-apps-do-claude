@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/docs/">Docs</a></div>
+<div class="wrap">
+<p>Troque o que está entre <code>< ></code>. Cada prompt é um passo do processo; a ordem importa.</p>
+<p>---</p>
+<h2>1. Descobrir quais apps valem para você</h2>
+<pre>
+Com base no que você sabe de mim e das conversas que tivemos, liste as ferramentas, páginas e
+planilhas que eu uso toda semana (ou que eu deveria ter). Para cada uma, diga:
+1. quantas vezes por semana eu uso (ou usaria);
+2. se ela precisa me alcançar: me avisar, abrir por atalho, ficar na barra de menus ou mexer nos meus arquivos;
+3. se é parecida com outra da lista.
+Passe tudo pelo filtro do app (três perguntas): 3 vezes ou mais por semana = app; precisa me alcançar = app; parecida com outra =
+vira uma aba da outra, não app novo. O resto fica como página (artifact).
+Termine com as 2 ou 3 que eu devo transformar em app primeiro, começando pela que mais come o meu tempo,
+e uma frase de porquê para cada. Não construa nada ainda.
+</pre>
+<p>Quer conferir a decisão fora do Claude? Passe a lista para o <code>apps.py</code> (ver README).</p>
+<h2>2. Construir o primeiro app (o que mais come o seu tempo)</h2>
+<pre>
+Faça um artifact para &lt;a tarefa que mais come o meu tempo, ex.: &quot;acompanhar onde vai o meu dia&quot;&gt;.
+Quero usar como app instalado no computador, então:
+- uma tela só, limpa, letras grandes;
+- &lt;se precisar me alcançar&gt; me avise com notificação quando &lt;condição&gt;;
+- guarde os meus dados entre uma abertura e outra;
+- ponha um botão &quot;Instalar como app&quot; no topo.
+Antes de escrever, me diga em 5 linhas o que a tela vai ter. Depois construa.
+</pre>
+<p>Exemplo pronto para colar: <code>exemplos/onde-foi-meu-tempo.html</code> ("Transforme este HTML num artifact e</p>
+<p>ponha um botão de instalar como app").</p>
+<p>Depois: menu do título do artifact (ou botão direito) → <strong>Install as app</strong> → <strong>Install</strong>. Não aparece? Atualize o</p>
+<p>Claude Desktop (Mac: Claude › Check for Updates; Windows: Help › Check for Updates).</p>
+<h2>3. Trazer o que você já tem</h2>
+<pre>
+Este é um projeto/página que eu já uso: &lt;cole a URL, o código ou um print&gt;.
+Transforme isto num artifact que faz o mesmo, com o mesmo visual. Mantenha os nomes e a ordem das telas.
+Me diga o que não deu para trazer (servidor, banco de dados, senhas) antes de terminar.
+</pre>
+<h2>4. Dar cara de app (ícone e nome)</h2>
+<pre>
+Crie um ícone simples para este app: &lt;ideia, ex.: &quot;relógio amarelo sobre fundo preto&quot;&gt;, e use como
+ícone do artifact. Nome curto, de uma ou duas palavras.
+</pre>
+<h2>5. Juntar o que você ainda faz fora</h2>
+<pre>
+Liste tudo o que eu ainda faço FORA deste app para terminar &lt;o trabalho, ex.: &quot;um vídeo&quot;&gt;.
+Pegue o que eu mais faço e adicione como uma ABA nova deste app (não um app novo).
+Se precisar de um serviço que eu já conectei ao Claude (conector), use esse conector.
+Antes de gastar qualquer crédito do serviço, me mostre quanto vai custar.
+</pre>
+<p>Regra do kit: um app que faz bem várias coisas > muitos apps. O gerador de imagem, a agenda, o e-mail que você já</p>
+<p>conectou entram como aba.</p>
+<h2>6. Poda (uma vez por mês)</h2>
+<pre>
+Estes são os meus apps e páginas: &lt;lista ou saída do &quot;apps.py poda&quot;&gt;.
+Me diga quais juntar num só (com abas) e quais apagar porque eu não uso.
+Não apague nada: só me dê a lista e o motivo.
+</pre>
+<h2>7. Ser dono, não inquilino</h2>
+<pre>
+Faça uma cópia completa do código deste app num arquivo HTML que eu possa guardar no meu computador,
+com tudo dentro (sem depender de link). Me diga o que deixa de funcionar fora do Claude
+(chamar o Claude, conectores).
+</pre>
+<p>Guarde com <code>python3 apps.py copia app.html --nome <app></code> (cada cópia fica datada em <code>copias/<app>/</code>).</p>
+<p>Para rodar a página fora do Claude, por link, num servidor seu: kit <strong>Artefatos Livres</strong></p>
+<p>(https://github.com/linnoff88-dev/artefatos-livres).</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">arckhe-apps-do-claude</a></div>
+</body>
+</html>
