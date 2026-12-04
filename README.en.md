@@ -1,6 +1,6 @@
 # Claude Apps
 
-[![Claude Apps: the 2 or 3 apps that are worth it](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/en/)
+[![Claude Apps: the 2 or 3 apps that are worth it](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/assets/)](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,7 +76,7 @@ Summary from the help center (details and source in [LIMITES.md](LIMITES.md)): b
 (no Linux, web or mobile); Docs/Slides/Sheets artifacts can't be installed; each permission is requested (notification, shortcut, floating,
 menu bar, full access); Anthropic does not review the apps; building and using them counts toward your plan limit; the app is the
 artifact (delete one and the other goes too). Hence step 10: keep your own copy. To run the page outside Claude,
-via a link and on your own server, see the [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres) kit.
+via a link and on your own server, see the [Artefatos Livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) kit.
 
 ## Tests
 

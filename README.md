@@ -76,7 +76,7 @@ Resumo da central de ajuda (detalhes e fonte em [LIMITES.md](LIMITES.md)): beta;
 (sem Linux, web e celular); artifacts de Docs/Slides/Sheets não instalam; cada permissão é pedida (aviso, atalho, flutuar,
 barra de menus, acesso total); a Anthropic não revisa os apps; construir e usar conta no limite do seu plano; o app é o
 artifact (apagou um, some o outro). Por isso o passo 10: guarde a sua cópia. Para rodar a página fora do Claude,
-por link e no seu servidor, veja o kit [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
+por link e no seu servidor, veja o kit [Artefatos Livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres).
 
 ## Testes
 

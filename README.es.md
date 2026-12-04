@@ -1,6 +1,6 @@
 # Apps do Claude
 
-[![Apps de Claude: las 2 o 3 apps que valen la pena](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/es/)
+[![Apps de Claude: las 2 o 3 apps que valen la pena](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/assets/)](https://linnoff88-dev.github.io/arckhe-apps-do-claude/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,7 +76,7 @@ Resumen del centro de ayuda (detalles y fuente en [LIMITES.md](LIMITES.md)): bet
 (sin Linux, web ni celular); los artifacts de Docs/Slides/Sheets no se pueden instalar; cada permiso se pide por separado (aviso, atajo, ventana flotante,
 barra de menús, acceso total); Anthropic no revisa las apps; construirlas y usarlas cuenta para el límite de tu plan; la app es el
 artifact (si borras uno, desaparece el otro). Por eso el paso 10: guarda tu copia. Para ejecutar la página fuera de Claude,
-mediante un enlace y en tu servidor, consulta el kit [Artefatos Livres](https://github.com/linnoff88-dev/artefatos-livres).
+mediante un enlace y en tu servidor, consulta el kit [Artefatos Livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres).
 
 ## Pruebas
 
