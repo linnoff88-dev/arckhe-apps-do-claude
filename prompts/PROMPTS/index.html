@@ -1,11 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompts — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/capa/favicon.ico" type="image/x-icon">
-<style>
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prompts — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/capa/favicon.ico" type="image/x-icon"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
 .hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
@@ -29,16 +53,7 @@ td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
 .nav a:hover{border-color:#6C67BD;color:#6C67BD}
 .rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
 .rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Docs</a></div>
-<div class="wrap">
-<p>Troque o que está entre <code>< ></code>. Cada prompt é um passo do processo; a ordem importa.</p>
-<p>---</p>
-<h2>1. Descobrir quais apps valem para você</h2>
-<pre>
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><div class="hero"><h1>Prompts</h1><p>Arckhé</p></div><div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">Docs</a></div><div class="wrap"><p>Troque o que está entre <code>< ></code>. Cada prompt é um passo do processo; a ordem importa.</p><p>---</p><h2>1. Descobrir quais apps valem para você</h2><pre>
 Com base no que você sabe de mim e das conversas que tivemos, liste as ferramentas, páginas e
 planilhas que eu uso toda semana (ou que eu deveria ter). Para cada uma, diga:
 1. quantas vezes por semana eu uso (ou usaria);
@@ -48,10 +63,7 @@ Passe tudo pelo filtro do app (três perguntas): 3 vezes ou mais por semana = ap
 vira uma aba da outra, não app novo. O resto fica como página (artifact).
 Termine com as 2 ou 3 que eu devo transformar em app primeiro, começando pela que mais come o meu tempo,
 e uma frase de porquê para cada. Não construa nada ainda.
-</pre>
-<p>Quer conferir a decisão fora do Claude? Passe a lista para o <code>apps.py</code> (ver README).</p>
-<h2>2. Construir o primeiro app (o que mais come o seu tempo)</h2>
-<pre>
+</pre><p>Quer conferir a decisão fora do Claude? Passe a lista para o <code>apps.py</code> (ver README).</p><h2>2. Construir o primeiro app (o que mais come o seu tempo)</h2><pre>
 Faça um artifact para &lt;a tarefa que mais come o meu tempo, ex.: &quot;acompanhar onde vai o meu dia&quot;&gt;.
 Quero usar como app instalado no computador, então:
 - uma tela só, limpa, letras grandes;
@@ -59,47 +71,65 @@ Quero usar como app instalado no computador, então:
 - guarde os meus dados entre uma abertura e outra;
 - ponha um botão &quot;Instalar como app&quot; no topo.
 Antes de escrever, me diga em 5 linhas o que a tela vai ter. Depois construa.
-</pre>
-<p>Exemplo pronto para colar: <code>exemplos/onde-foi-meu-tempo.html</code> ("Transforme este HTML num artifact e</p>
-<p>ponha um botão de instalar como app").</p>
-<p>Depois: menu do título do artifact (ou botão direito) → <strong>Install as app</strong> → <strong>Install</strong>. Não aparece? Atualize o</p>
-<p>Claude Desktop (Mac: Claude › Check for Updates; Windows: Help › Check for Updates).</p>
-<h2>3. Trazer o que você já tem</h2>
-<pre>
+</pre><p>Exemplo pronto para colar: <code>exemplos/onde-foi-meu-tempo.html</code> ("Transforme este HTML num artifact e</p><p>ponha um botão de instalar como app").</p><p>Depois: menu do título do artifact (ou botão direito) → <strong>Install as app</strong> → <strong>Install</strong>. Não aparece? Atualize o</p><p>Claude Desktop (Mac: Claude › Check for Updates; Windows: Help › Check for Updates).</p><h2>3. Trazer o que você já tem</h2><pre>
 Este é um projeto/página que eu já uso: &lt;cole a URL, o código ou um print&gt;.
 Transforme isto num artifact que faz o mesmo, com o mesmo visual. Mantenha os nomes e a ordem das telas.
 Me diga o que não deu para trazer (servidor, banco de dados, senhas) antes de terminar.
-</pre>
-<h2>4. Dar cara de app (ícone e nome)</h2>
-<pre>
+</pre><h2>4. Dar cara de app (ícone e nome)</h2><pre>
 Crie um ícone simples para este app: &lt;ideia, ex.: &quot;relógio amarelo sobre fundo preto&quot;&gt;, e use como
 ícone do artifact. Nome curto, de uma ou duas palavras.
-</pre>
-<h2>5. Juntar o que você ainda faz fora</h2>
-<pre>
+</pre><h2>5. Juntar o que você ainda faz fora</h2><pre>
 Liste tudo o que eu ainda faço FORA deste app para terminar &lt;o trabalho, ex.: &quot;um vídeo&quot;&gt;.
 Pegue o que eu mais faço e adicione como uma ABA nova deste app (não um app novo).
 Se precisar de um serviço que eu já conectei ao Claude (conector), use esse conector.
 Antes de gastar qualquer crédito do serviço, me mostre quanto vai custar.
-</pre>
-<p>Regra do kit: um app que faz bem várias coisas > muitos apps. O gerador de imagem, a agenda, o e-mail que você já</p>
-<p>conectou entram como aba.</p>
-<h2>6. Poda (uma vez por mês)</h2>
-<pre>
+</pre><p>Regra do kit: um app que faz bem várias coisas > muitos apps. O gerador de imagem, a agenda, o e-mail que você já</p><p>conectou entram como aba.</p><h2>6. Poda (uma vez por mês)</h2><pre>
 Estes são os meus apps e páginas: &lt;lista ou saída do &quot;apps.py poda&quot;&gt;.
 Me diga quais juntar num só (com abas) e quais apagar porque eu não uso.
 Não apague nada: só me dê a lista e o motivo.
-</pre>
-<h2>7. Ser dono, não inquilino</h2>
-<pre>
+</pre><h2>7. Ser dono, não inquilino</h2><pre>
 Faça uma cópia completa do código deste app num arquivo HTML que eu possa guardar no meu computador,
 com tudo dentro (sem depender de link). Me diga o que deixa de funcionar fora do Claude
 (chamar o Claude, conectores).
-</pre>
-<p>Guarde com <code>python3 apps.py copia app.html --nome <app></code> (cada cópia fica datada em <code>copias/<app>/</code>).</p>
-<p>Para rodar a página fora do Claude, por link, num servidor seu: kit <strong>Artefatos Livres</strong></p>
-<p>(https://github.com/linnoff88-dev/artefatos-livres).</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">arckhe-apps-do-claude</a></div>
-</body>
-</html>
+</pre><p>Guarde com <code>python3 apps.py copia app.html --nome <app></code> (cada cópia fica datada em <code>copias/<app>/</code>).</p><p>Para rodar a página fora do Claude, por link, num servidor seu: kit <strong>Artefatos Livres</strong></p><p>(https://github.com/linnoff88-dev/artefatos-livres).</p></div><div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-apps-do-claude/">arckhe-apps-do-claude</a></div><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
