@@ -90,4 +90,4 @@ lista para la IA, datos después de recargar). La instalación como app no se pr
 
 ## Licencia
 
-MIT. Kit de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-do-claude), gratis.
+MIT. Kit de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-do-claude/), gratis.

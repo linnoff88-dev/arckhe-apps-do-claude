@@ -90,4 +90,4 @@ list for the AI, data after reloading). Installing it as an app was not tested h
 
 ## License
 
-MIT. A free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-do-claude).
+MIT. A free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-apps-do-claude/).
